@@ -304,7 +304,7 @@ var Base_ClassList = {
 					["Piercing",    "Piercing (in Rage)"],
 					["Slashing",    "Slashing (in Rage)"],
 				],
-				savetxt: { text: ["Adv on Str saves in Rage"] },
+				savetxt: { text: ["**Adv on** Str saves in Rage"] },
 				calcChanges: {
 					atkCalc: [
 						function (fields, v, output) {
@@ -359,7 +359,7 @@ var Base_ClassList = {
 				description: levels.map(function (n) {
 					return n < 14 ? desc("I have Advantage on Dexterity saving throws unless I have the Incapacitated condition.") : " [Adv on Dex saves if not Incapacitated]";
 				}),
-				savetxt: { text: ["Adv on Dex saves"] },
+				savetxt: { text: ["**Adv on** Dex saves"] },
 				advantages: [["Dexterity", true]],
 			},
 			"reckless attack": {

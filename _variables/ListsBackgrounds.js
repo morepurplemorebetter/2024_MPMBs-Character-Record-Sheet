@@ -16,7 +16,6 @@ var Base_BackgroundList = {
 		equipright: [
 			["Robe", "", 4],
 			["Holy symbol (choose one)", "", 1],
-			["Belt pouch (with coins)", "", 1],
 		],
 		feature: "Acolyte",
 		// from PHB'14:
@@ -71,8 +70,7 @@ var Base_BackgroundList = {
 		],
 		equipright: [
 			["Traveler's clothes", "", 4],
-			["Pouch", "", 1],
-			["Belt pouch (with coins)", "", 1],
+			["Pouch", 2, 1],
 			["Dagger", 2, 1],
 		],
 		equip1stPage: {
@@ -144,7 +142,6 @@ var Base_BackgroundList = {
 		],
 		equipright: [
 			["Robe", "", 4],
-			["Belt pouch (with coins)", "", 1],
 			["Quarterstaff", "", 4],
 		],
 		equip1stPage: {
@@ -214,7 +211,6 @@ var Base_BackgroundList = {
 		],
 		equipright: [
 			["Traveler's Clothes", "", 4],
-			["Belt pouch (with coins)", 2, 1],
 			["Spear", "", 3],
 			["Shortbow", "", 2],
 			["Quiver, with:", "", 1],

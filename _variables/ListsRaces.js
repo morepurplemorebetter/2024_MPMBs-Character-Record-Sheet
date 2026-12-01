@@ -132,7 +132,7 @@ var Base_RaceList = {
 		size: 4,
 		speed: { walk: { spd: 30, enc: 20 } },
 		vision: [["Darkvision", 60]],
-		savetxt: { text: ["Adv on Int/Wis/Cha saves"] },
+		savetxt: { text: ["**Adv on** Int/Wis/Cha saves"] },
 		variants: ["forest", "rock"],
 		// form PHB'14:
 		age: " start adult life around age 40 and can live 350 to almost 500 years",

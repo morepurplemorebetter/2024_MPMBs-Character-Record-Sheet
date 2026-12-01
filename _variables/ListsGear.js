@@ -1481,7 +1481,7 @@ var Base_GearList = {
 	},
 	"costume": {
 		infoname: "Costume [5 gp]",
-		name: "Costume clothes",
+		name: "Costume",
 		amount: "",
 		weight: 4,
 		type: "clothes",
@@ -1706,7 +1706,7 @@ var Base_GearList = {
 	},
 	"pouch": {
 		infoname: "Pouch [5 sp]",
-		name: "Pou\uFEFFch",
+		name: "Pouch",
 		amount: "",
 		weight: 1,
 	},
