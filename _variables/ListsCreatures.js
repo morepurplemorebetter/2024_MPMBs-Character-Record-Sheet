@@ -3783,7 +3783,7 @@ var Base_CreatureList = {
 	},
 	"wolf": {
 		name: "Wolf",
-		nameAlt: ["Sled Dog", "Dog, Sled"], // from Rise of Tiamat
+		nameAlt: ["Sled Dog", "Dog, Sled"], // from Rise of Tiamat and Forgotten Realms: Heroes of Faerun
 		source: [["SRD24", 364], ["MM24", 373]],
 		size: 3,
 		type: "Beast",
