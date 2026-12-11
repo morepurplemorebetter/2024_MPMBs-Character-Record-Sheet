@@ -1330,6 +1330,16 @@ var Base_ClassList = {
 				}),
 				extraname: "Weapon Mastery",
 				choicesWeaponMasteries: true,
+				autoSelectExtrachoices: [{ // For Tactical Master
+					extrachoice: "push",
+					minlevel: 9,
+				}, {
+					extrachoice: "sap",
+					minlevel: 9,
+				}, {
+					extrachoice: "slow",
+					minlevel: 9,
+				}],
 			},
 			"action surge": {
 				name: "Action Surge",
@@ -1376,6 +1386,12 @@ var Base_ClassList = {
 					return n < 9 ? 0 : n < 13 ? 1 : n < 17 ? 2 : 3;
 				}),
 				recovery: "Long Rest",
+			},
+			"tactical master": {
+				name: "Tactical Master",
+				source: [["SRD24", 48], ["PHB24", 92]],
+				minlevel: 9,
+				description: desc("I can use the Push, Sap, or Slow mastery instead of a weapon's own mastery property."),
 			},
 			"studied attacks": {
 				name: "Studied Attacks",
@@ -2085,7 +2101,7 @@ var Base_ClassList = {
 				name: "Roving",
 				source: [["SRD24", 59], ["PHB24", 121]],
 				minlevel: 6,
-				description: desc("I have a Climb \x26 Swim speed equal to my Speed. I gain +10 ft Speed if not in Heavy armor."),
+				description: desc("I have a Climb " + (typePF ? "and" : "\x26") + " Swim speed equal to my Speed. I gain +10 ft Speed if not in Heavy armor."),
 				speed: {
 					walk: { spd: "+10",  enc: "" },
 					climb: { spd: "walk", enc: "walk" },
@@ -3586,6 +3602,7 @@ var Base_ClassSubList = {
 				minlevel: 3,
 				description: desc("As a Reaction when a creature I can see within 60 ft makes a damage roll or succeeds on an ability check or attack roll, I can expend and roll a Bardic Inspiration Die to subtract it from the result to reduce the damage or potentially causing it to fail or miss."),
 				action: [["reaction", ""]],
+				additional: "1 Bardic Inspiration",
 			},
 			"subclassfeature6": {
 				name: "Magical Discoveries",
@@ -3622,11 +3639,11 @@ var Base_ClassSubList = {
 					spellAdd: [
 						/**
 						 * Omitted because they only increase max HP, but don't restore any:
-						 * 		Aid, Heroes' Feast
+						 *   Aid, Heroes' Feast
 						 * Omitted because they don't restore HP on the turn they're cast:
-						 * 		Alustriel's Mooncloak, Aura of Life, Goodberry, Simbul's Synostodweomer
+						 *   Alustriel's Mooncloak, Aura of Life, Goodberry, Simbul's Synostodweomer
 						 * Included because they restore HP from 0 to 1:
-						 * 		Revivify, Raise Dead
+						 *   Revivify, Raise Dead
 						*/
 						function (spellKey, spellObj, spName) {
 							var castObj = CurrentSpells[spName];
@@ -3657,6 +3674,9 @@ var Base_ClassSubList = {
 								case "mass heal":
 									spellObj.description = spellObj.description.replace(/crea(tures)? in range; each.*?cure[sd]/i, "crea in range; each then +11 HP \x26 cured").replace(", and", ",");
 									return true;
+								// Would match, but shouldn't get a bonus
+								case "alustriel's mooncloak-1-end early":
+									return false;
 								// Exemptions, not instantaneous but work well with `genericSpellDmgEdit`
 								case "regenerate":
 									exemption = true;
@@ -4013,7 +4033,6 @@ var Base_ClassSubList = {
 				name: "Quivering Palm",
 				source: [["SRD24", 52], ["PHB24", 107]],
 				minlevel: 17,
-				extraname: "Focus Feature",
 				"quivering palm": {
 					name: "Quivering Palm",
 					extraname: "Open Hand 17",
@@ -4103,11 +4122,11 @@ var Base_ClassSubList = {
 					" \u2022 ***Holy Ward***. I have Advantage on saving throws I'm forced to make by a Fiend or Undead.",
 					" \u2022 ***Radiant Damage*** (Cha mod + Prof Bonus) is dealt to enemies starting " + (typePF ? "their" : "its") + " turn in the aura.",
 					" \u2022 ***Sunlight***. The aura is filled with Bright Light that is sunlight.",
-					"I can end it for free. I can expend a level 5+ spell slot (SS 5+) to restore use of this feature.",
+					"I can end it for free. I can expend a level 5 spell slot (SS 5) to restore use of this feature.",
 				]),
 				recovery: "Long Rest",
 				usages: 1,
-				altResource: "SS 5+",
+				altResource: "SS 5",
 				action: [["bonus action", ""]],
 			},
 		},
@@ -4186,9 +4205,9 @@ var Base_ClassSubList = {
 				source: [["SRD24", 64], ["PHB24", 137]],
 				minlevel: 9,
 				description: " [extra Cunning Strike option]",
-				extraname: "Cunning Strike",
 				"stealth attack": {
 					name: "Stealth Attack",
+					extraname: "Cunning Strike",
 					source: [["SRD24", 63], ["PHB24", 131]],
 					description: desc("If I have the Hide action's Invisible condition, this attack doesn't end it if I end the turn behind Three-Quarters Cover or Total Cover."),
 					additional: "1d6 cost",
