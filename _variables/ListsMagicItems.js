@@ -366,7 +366,7 @@ var Base_MagicItemsList = {
 		attunement: true,
 		description: [
 			"I have Resistance to Bludgeoning, Piercing, and Slashing damage while wearing this plate armor.",
-			"***Metal Shell***. As a Magic action once per dawn, I can give myself Immunity to Bludgeoning, Piercing, and Slashing damage for 10 minutes or until I'm no longer wearing the armor.",
+			"##Metal Shell##. As a Magic action once per dawn, I can give myself Immunity to Bludgeoning, Piercing, and Slashing damage for 10 minutes or until I'm no longer wearing the armor.",
 		],
 		descriptionFull: [
 			"You have Resistance to Bludgeoning, Piercing, and Slashing damage while you wear this armor.",
@@ -886,7 +886,7 @@ var Base_MagicItemsList = {
 		rarity: "Uncommon",
 		magicItemTable: "Implements",
 		attunement: true,
-		description: "These furred boots are snug and feel warm. While wearing them, I gain the following benefits. ***Cold Resistance***. I have Resistance to Cold damage and can tolerate temperatures of 0 \xB0F or lower without additional protection. ***Winter Strider***. I ignore Difficult Terrain created by ice or snow.",
+		description: "These furred boots are snug and feel warm. While wearing them, I gain the following benefits. ##Cold Resistance##. I have Resistance to Cold damage and can tolerate temperatures of 0 \xB0F or lower without additional protection. ##Winter Strider##. I ignore Difficult Terrain created by ice or snow.",
 		descriptionFull: [
 			"These furred boots are snug and feel warm. While wearing them, you gain the following benefits.",
 			"***Cold Resistance***. You have Resistance to Cold damage and can tolerate temperatures of 0 degrees Fahrenheit or lower without any additional protection.",
@@ -1600,10 +1600,10 @@ var Base_MagicItemsList = {
 		type: "Wondrous Item",
 		rarity: "Uncommon",
 		magicItemTable: ["Arcana", "Implements"],
-		description: "As a Magic action, I open the flask and speak a command word, pouring fresh/salt water out until my next turn starts. ***Stream*** for 1 gal. ***Fountain*** for 5 gal. ***Geyser*** for 30 gal in a 30 ft by 1 ft Line. I can aim the geyser at one creature, which has to make a DC 13 Strength save or take 1d4 Bludgeoning damage and fall Prone.",
+		description: "As a Magic action, I open the flask and speak a command word, pouring fresh/salt water out until my next turn starts. **Stream** for 1 gal. **Fountain** for 5 gal. **Geyser** for 30 gal in a 30 ft by 1 ft Line. I can aim the geyser at one creature, which has to make a DC 13 Strength save or take 1d4 Bludgeoning damage and fall Prone.",
 		descriptionLong: [
 			"As a Magic action, I can remove the stopper from this flask and speak a command word, causing fresh or salt water (my choice) to pour out until the start of my next turn.",
-			"***Stream*** produces 1 gal. ***Fountain*** produces 5 gal. ***Geyser*** produces 30 gallons of water that gushes forth in a Line 30 ft long and 1 ft wide. If I am holding the decanter, I can aim the geyser in one direction (no action). One creature of my choice in the Line must make a DC 13 Strength save or take 1d4 Bludgeoning damage and fall Prone. Instead of targeting a creature, I can have it knock over an unattended object in the Line that weighs \u2264200 lb.",
+			"**Stream** produces 1 gal. **Fountain** produces 5 gal. **Geyser** produces 30 gallons of water that gushes forth in a Line 30 ft long and 1 ft wide. If I am holding the decanter, I can aim the geyser in one direction (no action). One creature of my choice in the Line must make a DC 13 Strength save or take 1d4 Bludgeoning damage and fall Prone. Instead of targeting a creature, I can have it knock over an unattended object in the Line that weighs \u2264200 lb.",
 		],
 		descriptionFull: [
 			"This stoppered flask sloshes when shaken, as if it contains water. The decanter weighs 2 pounds.",
@@ -1849,7 +1849,7 @@ var Base_MagicItemsList = {
 		magicItemTable: "Armaments",
 		attunement: true,
 		cursed: true,
-		description: "While wearing this armor, I gain +1 AC, know Abyssal, and can use its clawed gauntlets to make Unarmed Strikes that deal 1d8 Slashing damage with a +1 bonus to hit and damage. ***Curse.*** I can't doff the armor and have Disadvantage on attacks and saving throws against demons.",
+		description: "While wearing this armor, I gain +1 AC, know Abyssal, and can use its clawed gauntlets to make Unarmed Strikes that deal 1d8 Slashing damage with a +1 bonus to hit and damage. ##Curse##. I can't doff the armor and have Disadvantage on attacks and saving throws against demons.",
 		descriptionFull: [
 			"While wearing this armor, you gain a +1 bonus to Armor Class, and you know Abyssal. In addition, the armor's clawed gauntlets allow your Unarmed Strikes to deal 1d8 Slashing damage instead of the usual Bludgeoning damage, and you gain a +1 bonus to the attack and damage rolls of your Unarmed Strikes.",
 			"***Curse***. Once you don this cursed armor, you can't doff it unless you are targeted by a *Remove Curse* spell or similar magic. While wearing the armor, you have Disadvantage on attack rolls against demons and on saving throws against their spells and special abilities.",
@@ -2375,9 +2375,9 @@ var Base_MagicItemsList = {
 		description: "This +1 bow has no string, but an arrow of golden energy appears as I pull my arm back in a firing motion. These arrows deal Force damage, emit 20-ft radius Bright Light and 20-ft radius Dim Light, and disappear after the attack. I can fire special arrows from it, see Notes page.",
 		descriptionLong: [
 			"An arrow of golden energy appears when I attack with this +1 bow. The arrow deals Force damage, emits 20 ft Bright and 20 ft Dim Light, and disappears after the attack.",
-			"***Arrow of Restraint***. As a ranged attack, instead of damage DC 15 Str save or Restrained for 1 min. Target can try to escape as an action with a DC 20 Str (Athletics) check.",
-			"***Arrow of Transport***. As a Magic action, I can teleport a willing <Medium creature or unattended object up to 5-ft Cube that I can see in 60 ft to an empty space in 10 ft of me.",
-			"***Energy Ladder***. As a Magic action, I create a ladder up to 60 ft high on a wall within 60 ft.",
+			"##Arrow of Restraint##. As a ranged attack, instead of damage DC 15 Str save or Restrained for 1 min. Target can try to escape as an action with a DC 20 Str (Athletics) check.",
+			"##Arrow of Transport##. As a Magic action, I can teleport a willing <Medium creature or unattended object up to 5-ft Cube that I can see in 60 ft to an empty space in 10 ft of me.",
+			"##Energy Ladder##. As a Magic action, I create a ladder up to 60 ft high on a wall within 60 ft.",
 		],
 		descriptionFull: [
 			"You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon, which has no string. Each time you pull your arm back in a firing motion, a magical arrow made of golden energy appears nocked and ready to fire. An arrow produced by this weapon deals Force damage instead of Piercing damage on a hit, and it disappears after it hits or misses its target. Until it disappears, the arrow emits Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
@@ -2632,7 +2632,7 @@ var Base_MagicItemsList = {
 				name: "Figurine of Wondrous Power (Ivory Goats)",
 				rarity: "Rare",
 				description: "As a Magic action, I can throw 1 of these 3 statuettes to an empty space within 60 ft. Each figurine turns into a creature for a number of hours or until it drops to 0 HP or I touch it and use a Magic action to revert it. It is Friendly, obeys my commands, and acts after me on my Initiative. See Companion pages.",
-				descriptionLong: "As a Magic action, I can throw one of these three statuettes to an empty space within 60 ft. Each figurine turns into a specific creature for a number of hours or until it drops to 0 HP or I touch it and use a Magic action to make it revert back. Each creature is Friendly, obeys my commands, understands my languages, and acts after me on my Initiative. The ***Goat of Terror*** can become a **Giant Goat** for 3 hours. The ***Goat of Traveling*** can become a large goat (**Riding Horse** stats) for 24 hours, which don't need to be consecutive. The ***Goat of Travail*** can become a **Giant Goat** for 3 hours. See Companion pages.",
+				descriptionLong: "As a Magic action, I can throw one of these three statuettes to an empty space within 60 ft. Each figurine turns into a specific creature for a number of hours or until it drops to 0 HP or I touch it and use a Magic action to make it revert back. Each creature is Friendly, obeys my commands, understands my languages, and acts after me on my Initiative. The ##Goat of Terror## can become a **Giant Goat** for 3 hours. The ##Goat of Traveling## can become a large goat (**Riding Horse** stats) for 24 hours, which don't need to be consecutive. The ##Goat of Travail## can become a **Giant Goat** for 3 hours. See Companion pages.",
 				descriptionFull: descriptionFull.concat([
 					"***Ivory Goats (Rare)***. These ivory statuettes of goats are always created in sets of three. Each goat looks unique and functions differently from the others. Their properties are as follows:",
 					" \u2022 **Goat of Terror**. This figurine can become a **Giant Goat** for up to 3 hours. The goat can't attack, but you can (harmlessly) remove its horns and use them as weapons. One horn becomes a *+1 Lance*, and the other becomes a *+2 Longsword*. Removing a horn requires a Magic action, and the weapons disappear and the horns return when the goat reverts to figurine form. While you ride the goat, any Hostile creature that starts its turn within a 30-foot Emanation originating from the goat must succeed on a DC 15 Wisdom saving throw or have the Frightened condition for 1 minute, until you are no longer riding the goat, or until the goat reverts to figurine form. The Frightened creature repeats the save at the end of each of its turns, ending the effect on itself on a success. Once it succeeds on the save, a creature is immune to this effect for the next 24 hours. Once the figurine has been used, it can't be used again until 15 days have passed.",
@@ -3462,13 +3462,13 @@ var Base_MagicItemsList = {
 				"This helm is set with 1d10 diamonds, 2d10 rubies, 3d10 fire opals, and 4d10 opals. Any gem pried from the helm crumbles to dust. When all the gems are removed or destroyed, the helm loses its magic.",
 				"While wearing the helm, if I take Fire damage as a result of failing a saving throw against a spell, I must Roll 1d20. On a roll of 1, the helm emits beams of light from its remaining gems and each creature within a 60-foot Emanation originating from me must succeed on a DC 17 Dexterity saving throw or be struck by a beam taking Radiant damage equal to the number of gems in the helm. The helm is then destroyed.",
 				"Each gem conveys the following benefits while wearing the helm:",
-				"***Diamond.*** As long as it has at least one diamond, the helm emits a 30-foot Emanation. When at least one Undead is within that area, the Emanation is filled with Dim Light. Any Undead that starts its turn in that area takes 1d6 Radiant damage.",
+				"##Diamond##. As long as it has at least one diamond, the helm emits a 30-foot Emanation. When at least one Undead is within that area, the Emanation is filled with Dim Light. Any Undead that starts its turn in that area takes 1d6 Radiant damage.",
 				"I can use a diamond to cast *Prismatic Spray* (save DC 18), using the gem as a component. The diamond is destroyed when the spell is cast and disappears from the helm.",
-				"***Fire Opal.*** As a Magic action as long as the helm has at least one fire opal, I can cause one weapon I am holding to burst into flames. The flames emit Bright Light in a 10-ft radius and Dim Light for an additional 10 ft. The flames are harmless to me and the weapon. When I hit with an attack using the blazing weapon, the target takes an extra 1d6 Fire damage. The flames last until I take a Bonus Action to extinguish them or until I drop or stow the weapon.",
+				"##Fire Opal##. As a Magic action as long as the helm has at least one fire opal, I can cause one weapon I am holding to burst into flames. The flames emit Bright Light in a 10-ft radius and Dim Light for an additional 10 ft. The flames are harmless to me and the weapon. When I hit with an attack using the blazing weapon, the target takes an extra 1d6 Fire damage. The flames last until I take a Bonus Action to extinguish them or until I drop or stow the weapon.",
 				"I can use a fire opal to cast *Fireball* (save DC 18), using the gem as a component. The fire opal is destroyed when the spell is cast and disappears from the helm.",
-				"***Ruby.*** As long as the helm has at least one ruby, I have Resistance to Fire damage.",
+				"##Ruby##. As long as the helm has at least one ruby, I have Resistance to Fire damage.",
 				"I can use a ruby to cast *Wall of Fire* (save DC 18), using the gem as a component. The ruby is destroyed when the spell is cast and disappears from the helm.",
-				"***Opal.*** I can use an opal to cast *Daylight*, using the gem as a component. The opal is destroyed when the spell is cast and disappears from the helm.",
+				"##Opal##. I can use an opal to cast *Daylight*, using the gem as a component. The opal is destroyed when the spell is cast and disappears from the helm.",
 			],
 		}],
 	},
@@ -4089,7 +4089,7 @@ var Base_MagicItemsList = {
 		rarity: "Legendary",
 		magicItemTable: "Armaments",
 		attunement: true,
-		description: "This weapon gives me a +1 bonus to attack rolls, damage rolls. and all saving throws. ***Luck***. Once per dawn as long as I am not Incapacitated, I can" + (typePF ? "" : " call on its luck to") + " reroll a failed D20 Test. I must use the second roll. ***Wish***. Once per dawn while holding the blade, I can expend 1 of its 1d3 charges to cast Wish. It can't regain charges.",
+		description: "This weapon gives me a +1 bonus to attack rolls, damage rolls. and all saving throws. ##Luck##. Once per dawn as long as I am not Incapacitated, I can" + (typePF ? "" : " call on its luck to") + " reroll a failed D20 Test. I must use the second roll. ##Wish##. Once per dawn while holding the blade, I can expend 1 of its 1d3 charges to cast Wish. It can't regain charges.",
 		descriptionFull: [
 			"You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon. While the weapon is on your person, you also gain a +1 bonus to saving throws.",
 			"***Luck***. If the weapon is on your person, you can call on its luck (no action required) to reroll one failed D20 Test if you don't have the Incapacitated condition. You must use the second roll. Once used, this property can't be used again until the next dawn.",
@@ -4680,7 +4680,7 @@ var Base_MagicItemsList = {
 		attunement: true,
 		description: [
 			"While wearing this pendant, I gain the following benefits.",
-			"***Life Preservation***. Whenever I make a Death Saving Throw, I can change a roll of 9 or less to a 10, turning a failure into a success. ***Natural Healing Boost***. Whenever I roll a Hit Point Die to regain Hit Points, I double the number of Hit Points it restores.",
+			"##Life Preservation##. Whenever I make a Death Saving Throw, I can change a roll of 9 or less to a 10, turning a failure into a success. ##Natural Healing Boost##. Whenever I roll a Hit Point Die to regain Hit Points, I double the number of Hit Points it restores.",
 		],
 		descriptionFull: [
 			"While wearing this pendant, you gain the following benefits.",
@@ -5585,9 +5585,9 @@ var Base_MagicItemsList = {
 			description: "This ring has 5 charges, regaining 1d4+1 at dawn. While wearing it, Elementals have Disadv to attack me while I have Adv vs them, I know Auran, have Lightning Resistance, Fly Speed \x26 can hover. As a Magic action, an Elemental in 60 ft makes a DC 18 Wis save or is Charmed and obeys my commands till my next turn starts.",
 			descriptionLong: [
 				"While wearing this Elemental Plane of Air linked ring, I have the following benefits. The ring has 5 charges and regains 1d4+1 at dawn, which I can use to cast spells (save DC 18).",
-				"***Elemental Bane***. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
-				"***Elemental Compulsion***. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
-				"***Air Elemental Focus***. I know Auran, have Resistance to Lightning damage, have a Fly Speed equal to my Speed, and can hover.",
+				"##Elemental Bane##. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
+				"##Elemental Compulsion##. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
+				"##Air Elemental Focus##. I know Auran, have Resistance to Lightning damage, have a Fly Speed equal to my Speed, and can hover.",
 			],
 			descriptionFull: [
 				"This ring is linked to the Elemental Plane of Air. The ring has the following properties.",
@@ -5632,9 +5632,9 @@ var Base_MagicItemsList = {
 			description: "This ring has 5 charges, regaining 1d4+1 at dawn. While wearing it, I have Adv to attack Elementals and they Disadv vs me, I know Terran, have Acid Resistance, and can move through earth or rock as Difficult Terrain. As a Magic action, Elemental in 60 ft DC 18 Wis save or Charmed and obeys my commands for 1 round.",
 			descriptionLong: [
 				"While wearing this Elemental Plane of Earth linked ring, I have the following benefits. The ring has 5 charges and regains 1d4+1 at dawn, which I can use to cast spells (save DC 18).",
-				"***Elemental Bane***. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
-				"***Elemental Compulsion***. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
-				"***Earth Elemental Focus***. I know Terran, have Acid Resistance, rubble/rocks aren't Difficult Terrain for me and I can move through solid earth/rock at half speed, but can't stop.",
+				"##Elemental Bane##. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
+				"##Elemental Compulsion##. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
+				"##Earth Elemental Focus##. I know Terran, have Acid Resistance, rubble/rocks aren't Difficult Terrain for me and I can move through solid earth/rock at half speed, but can't stop.",
 			],
 			descriptionFull: [
 				"This ring is linked to the Elemental Plane of Earth. The ring has the following properties.",
@@ -5672,9 +5672,9 @@ var Base_MagicItemsList = {
 			description: "This ring has 5 charges, regaining 1d4+1 at dawn. While wearing it, Elementals have Disadv to attack me while I have Adv vs them, I know Ignan, and I have Fire Resistance. As a Magic action, I can have an Elemental within 60 ft make a DC 18 Wis save or be Charmed and obey my commands until the start of my next turn.",
 			descriptionLong: [
 				"While wearing this Elemental Plane of Fire linked ring, I have the following benefits. The ring has 5 charges and regains 1d4+1 at dawn, which I can use to cast spells (save DC 18).",
-				"***Elemental Bane***. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
-				"***Elemental Compulsion***. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
-				"***Fire Elemental Focus***. I know Ignan and have Immunity to Fire damage.",
+				"##Elemental Bane##. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
+				"##Elemental Compulsion##. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
+				"##Fire Elemental Focus##. I know Ignan and have Immunity to Fire damage.",
 			],
 			descriptionFull: [
 				"This ring is linked to the Elemental Plane of Fire. The ring has the following properties.",
@@ -5716,9 +5716,9 @@ var Base_MagicItemsList = {
 			description: "This ring has 5 charges, regaining 1d4+1 at dawn. While wearing it, Elementals have Disadv to attack me while I have Adv vs them, I know Aquan, have a Swim Speed, and can breath underwater. As a Magic action, an Elemental in 60 ft makes a DC 18 Wis save or is Charmed and obeys my commands till my next turn starts.",
 			descriptionLong: [
 				"While wearing this Elemental Plane of Water linked ring, I have the following benefits. The ring has 5 charges and regains 1d4+1 at dawn, which I can use to cast spells (save DC 18).",
-				"***Elemental Bane***. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
-				"***Elemental Compulsion***. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
-				"***Water Elemental Focus***. I know Aquan, gain a 60 ft Swim Speed, and can breathe underwater.",
+				"##Elemental Bane##. I have Adv on attacks vs Elementals and they have Disadv to attack me.",
+				"##Elemental Compulsion##. As a Magic action, I can have an Elemental I " + (typePF ? "see " : "can see with") + "in 60 ft make a DC 18 Wis save or be Charmed and I decide its move and action until my next turn starts.",
+				"##Water Elemental Focus##. I know Aquan, gain a 60 ft Swim Speed, and can breathe underwater.",
 			],
 			descriptionFull: [
 				"This ring is linked to the Elemental Plane of Water. The ring has the following properties.",
@@ -5939,7 +5939,7 @@ var Base_MagicItemsList = {
 		rarity: "Very Rare",
 		magicItemTable: "Arcana",
 		attunement: true,
-		description: "This ring has 6 charges and regains 1d6 at dawn. While wearing it, I can cast *Dancing Lights* (0 charges), *Light* (0 charges), and *Faerie Fire* (1 charge). As a Magic action, I can use it to create ***Lightning Spheres*** (2 charges), or ***Shooting Stars*** (1-3 charges). All have save DC 15. See Spell Sheet and third page Notes.",
+		description: "This ring has 6 charges and regains 1d6 at dawn. While wearing it, I can cast *Dancing Lights* (0 charges), *Light* (0 charges), and *Faerie Fire* (1 charge). As a Magic action, I can use it to create ##Lightning Spheres## (2 charges), or ##Shooting Stars## (1-3 charges). All have save DC 15. See Spell Sheet and third page Notes.",
 		descriptionFull: [
 			"You can cast *Dancing Lights* or *Light* from the ring.",
 			"The ring has 6 charges and regains 1d6 expended charges daily at dawn. You can expend its charges to use the properties below.",
@@ -6394,7 +6394,7 @@ var Base_MagicItemsList = {
 		magicItemTable: "Relics",
 		attunement: true,
 		description: "While holding this rod, I have Adv" + (typePF ? "" : "antage") + " on Initiative \x26 Perception, and can cast certain spells. As a Magic action once per dawn, I can plant the rod" + (typePF ? "" : " in the ground") + " and have it shed 60 ft Bright" + (typePF ? "" : " Light") + " and 60 ft Dim Light for 10 min. In the Bright Light, my allies and I gain a +1 bonus to AC and saves, and can sense Invisible creatures in the area.",
-		descriptionLong: "While holding this rod, I have Advantage on my Initiative and Wisdom (Perception) checks and I can use it to cast either *Detect Evil and Good*, *Detect Magic*, *Detect Poison and Disease*, or *See Invisibility*. ***Protective Aura***. As a Magic action once per dawn, I can plant the rod's haft in the ground, making its head shed Bright Light in a 60-ft radius and Dim Light for another 60 ft. This lasts 10 minutes or until a creature pulls the rod from the ground as a Magic action. While in the Bright Light, my allies and I gain a +1 bonus to AC and saves and can sense the location of invisible creatures that are also in the Bright Light.",
+		descriptionLong: "While holding this rod, I have Advantage on my Initiative and Wisdom (Perception) checks and I can use it to cast either *Detect Evil and Good*, *Detect Magic*, *Detect Poison and Disease*, or *See Invisibility*. ##Protective Aura##. As a Magic action once per dawn, I can plant the rod's haft in the ground, making its head shed Bright Light in a 60-ft radius and Dim Light for another 60 ft. This lasts 10 minutes or until a creature pulls the rod from the ground as a Magic action. While in the Bright Light, my allies and I gain a +1 bonus to AC and saves and can sense the location of invisible creatures that are also in the Bright Light.",
 		descriptionFull: [
 			"This rod has the following properties.",
 			"***Alertness***. While holding the rod, you have Advantage on Wisdom (Perception) checks and on Initiative rolls.",
@@ -6433,7 +6433,7 @@ var Base_MagicItemsList = {
 		rarity: "Legendary",
 		magicItemTable: "Armaments",
 		attunement: true,
-		description: "This rod functions as a +3 Mace. As a Bonus Action, I can press one of the six buttons on the rod, changing it to a 50 ft climbing pole, flaming sword, +3 Battleaxe, +3 Spear, +10 battering ram, compass, or back to normal. The rod can also ***Drain Life***, ***Paralyze***, and ***Terrify***, each once per dawn. See Notes page.",
+		description: "This rod functions as a +3 Mace. As a Bonus Action, I can press one of the six buttons on the rod, changing it to a 50 ft climbing pole, flaming sword, +3 Battleaxe, +3 Spear, +10 battering ram, compass, or back to normal. The rod can also ##Drain Life##, ##Paralyze##, and ##Terrify##, each once per dawn. See Notes page.",
 		descriptionFull: [
 			"This rod has a flanged head, and it functions as a magic Mace that grants a +3 bonus to attack rolls and damage rolls made with it. The rod has properties associated with six different buttons that are set in a row along the haft. It has three other properties as well, detailed below.",
 			"***Buttons***. You can press one of the following buttons as a Bonus Action; a button's effect lasts until you push a different button or until you push the same button again, which causes the rod to revert to its normal form:",
@@ -6624,7 +6624,7 @@ var Base_MagicItemsList = {
 		rarity: "Legendary",
 		magicItemTable: "Relics",
 		attunement: true,
-		description: "This beetle-shaped medallion gives me advantage on saves against spells and +1 to AC. ***Preservation***. As a Reaction when I fail a save against a Necromancy spell or harmful effect from an Undead, I can expend 1 charge and succeed on the save instead. It has 12 charges and is destroyed when the last charge is used.",
+		description: "This beetle-shaped medallion gives me advantage on saves against spells and +1 to AC. ##Preservation##. As a Reaction when I fail a save against a Necromancy spell or harmful effect from an Undead, I can expend 1 charge and succeed on the save instead. It has 12 charges and is destroyed when the last charge is used.",
 		descriptionFull: [
 			"This beetle-shaped medallion provides three benefits while it is on your person.",
 			"***Defense***. You gain a +1 bonus to Armor Class.",
@@ -6758,8 +6758,8 @@ var Base_MagicItemsList = {
 		rarity: "Very Rare",
 		magicItemTable: "Armaments",
 		attunement: true,
-		description: "This Shield adds +2 AC. ***Forceful Bash***. When I take the Attack action, I can make one melee attack with it. ***Protective Field***. As a Reaction once per dawn when an ally that I can see within 5 ft or I am the target of an attack or make a save against an area of effect, I can create an immobile, impassible ward. See Notes.",
-		descriptionLong: "This Shield adds +2 AC. ***Forceful Bash***. As part of an Attack action, I can use it to make one proficient attack using Str" + (typePF ? "" : "ength") + " which deals 2d6+2" + (typePF ? "" : "+Strength modifier") + " Force damage, pushes the target 10 ft away, and knocks them Prone if my size or smaller. ***Protective Field***. As a Reaction once per dawn when an ally that I can see within 5 ft or I am the target of an attack or make a save against an area of effect, I can create an immobile 5-ft Emanation originating from me. Nothing can pass into or out of it. Creatures cannot affect those inside and vice versa. The effect lasts while I maintain Concentration, up to 1 minute. See Notes page",
+		description: "This Shield adds +2 AC. ##Forceful Bash##. When I take the Attack action, I can make one melee attack with it. ##Protective Field##. As a Reaction once per dawn when an ally that I can see within 5 ft or I am the target of an attack or make a save against an area of effect, I can create an immobile, impassible ward. See Notes.",
+		descriptionLong: "This Shield adds +2 AC. ##Forceful Bash##. As part of an Attack action, I can use it to make one proficient attack using Str" + (typePF ? "" : "ength") + " which deals 2d6+2" + (typePF ? "" : "+Strength modifier") + " Force damage, pushes the target 10 ft away, and knocks them Prone if my size or smaller. ##Protective Field##. As a Reaction once per dawn when an ally that I can see within 5 ft or I am the target of an attack or make a save against an area of effect, I can create an immobile 5-ft Emanation originating from me. Nothing can pass into or out of it. Creatures cannot affect those inside and vice versa. The effect lasts while I maintain Concentration, up to 1 minute. See Notes page",
 		descriptionFull: [
 			"While holding this Shield, you have a +2 bonus to Armor Class. This bonus is in addition to the Shield's normal bonus to AC.",
 			"The Shield has the following additional properties that you can use while holding it.",
@@ -7007,8 +7007,8 @@ var Base_MagicItemsList = {
 		descriptionLong: [
 			"This staff has 10 charges and regains 1d8+2 charges at dawn. If I use the last charge, I roll 1d20. On a 1, the staff crumbles to dust. While holding the staff, I can expend 1 charge to cast *Charm Person*, *Command*, or *Comprehend Languages* using my spell save DC.",
 			(typePF ? "If" : "When") + " an Enchantment spell targets only me while I'm holding the staff, I can do the following.",
-			"***Reflect Enchantment***. As a Reaction when I succeed on the save, I can expend 1 charge to turn the spell back on its caster as if I had cast the spell.",
-			"***Resist Enchantment***. Once per dawn when I fail the save, I can turn it into a success.",
+			"##Reflect Enchantment##. As a Reaction when I succeed on the save, I can expend 1 charge to turn the spell back on its caster as if I had cast the spell.",
+			"##Resist Enchantment##. Once per dawn when I fail the save, I can turn it into a success.",
 		],
 		descriptionFull: [
 			"This staff has 10 charges. While holding the staff, you can use any of its properties:",
@@ -7645,8 +7645,8 @@ var Base_MagicItemsList = {
 		rarity: "Very Rare",
 		magicItemTable: ["Arcana", "Relics"],
 		attunement: true,
-		description: "This +2 Quarterstaff has five properties that, once used, can't be used again until the next dawn. As a Magic action while holding the staff, I can use ***Lightning Strike*** or ***Thunderclap***. When I hit a melee attack with the staff, I can use ***Thunder***, ***Lightning***, or, as a Bonus Action, ***Thunder and Lightning***. See Notes page.",
-		descriptionLong: "This +2 Quarterstaff has five properties that, once used, can't be used again until the next dawn. On a melee hit with it, I can use ***Lightning*** (no action) for +2d6 Lightning damage, or ***Thunder*** (no action) to have the target make a DC 17 Con save or be Stunned until my next turn ends, or ***Thunder and Lightning*** (Bonus Action) to apply both Lightning and Thunder. ***Lightning Strike***. As a Magic action, 5 ft by 120 ft Line deals 9d6 Lightning damage, DC 17 Dex save for half. ***Thunderclap***. As a Magic action, 60-ft Emanation deals 2d6 Thunder damage and Deafened for 1 min, DC 17 Con save for half damage only.",
+		description: "This +2 Quarterstaff has five properties that, once used, can't be used again until the next dawn. As a Magic action while holding the staff, I can use ##Lightning Strike## or ##Thunderclap##. When I hit a melee attack with the staff, I can use ##Thunder##, ##Lightning##, or, as a Bonus Action, ##Thunder and Lightning##. See Notes page.",
+		descriptionLong: "This +2 Quarterstaff has five properties that, once used, can't be used again until the next dawn. On a melee hit with it, I can use ##Lightning## (no action) for +2d6 Lightning damage, or ##Thunder## (no action) to have the target make a DC 17 Con save or be Stunned until my next turn ends, or ##Thunder and Lightning## (Bonus Action) to apply both Lightning and Thunder. ##Lightning Strike##. As a Magic action, 5 ft by 120 ft Line deals 9d6 Lightning damage, DC 17 Dex save for half. ##Thunderclap##. As a Magic action, 60-ft Emanation deals 2d6 Thunder damage and Deafened for 1 min, DC 17 Con save for half damage only.",
 		descriptionFull: [
 			"This staff can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. It also has the following additional properties. Once one of these properties is used, it can't be used again until the next dawn.",
 			"***Lightning***. When you hit with a melee attack using the staff, you can cause the target to take an extra 2d6 Lightning damage (no action required).",
@@ -7986,11 +7986,11 @@ var Base_MagicItemsList = {
 		rarity: "Very Rare",
 		magicItemTable: "Armaments",
 		attunement: true,
-		description: "This Greatclub deals +1d8 Thunder damage (or +3d8 vs objects). It sets my Strength to 20. ***Clap of Thunder***. As a Magic action, I can have all in a 30-ft Cone make a DC 15 Str save or be Prone. ***Earthquake***. As a Magic action once per dawn, I can strike the ground to create seismic activity in 50 ft, see Notes page.",
+		description: "This Greatclub deals +1d8 Thunder damage (or +3d8 vs objects). It sets my Strength to 20. ##Clap of Thunder##. As a Magic action, I can have all in a 30-ft Cone make a DC 15 Str save or be Prone. ##Earthquake##. As a Magic action once per dawn, I can strike the ground to create seismic activity in 50 ft, see Notes page.",
 		descriptionLong: [
 			"This Greatclub does +1d8 Thunder damage (or +3d8 vs objects). It sets my Strength to 20.",
-			"***Clap of Thunder***. As a Magic action, I can strike a surface to create a 30-ft Cone. Objects in it take 3d8 Thunder damage. Creatures in it make a DC 15 Str save or are Prone.",
-			"***Earthquake***. As a Magic action once per dawn, I can strike the ground to create a 50-ft radius circle. Creatures in it make a DC 20 Dex save or are Prone and a DC 20 Con save or lose Concentration. Buildings partly in it take 50 Bludgeoning damage. I can have a 30-ft deep, 10-ft wide fissure open in the area and creatures make a DC 20 Dex save or fall in.",
+			"##Clap of Thunder##. As a Magic action, I can strike a surface to create a 30-ft Cone. Objects in it take 3d8 Thunder damage. Creatures in it make a DC 15 Str save or are Prone.",
+			"##Earthquake##. As a Magic action once per dawn, I can strike the ground to create a 50-ft radius circle. Creatures in it make a DC 20 Dex save or are Prone and a DC 20 Con save or lose Concentration. Buildings partly in it take 50 Bludgeoning damage. I can have a 30-ft deep, 10-ft wide fissure open in the area and creatures make a DC 20 Dex save or fall in.",
 		],
 		descriptionFull: [
 			"While you are attuned to this magic weapon, your Strength is 20 unless your Strength is already equal to or greater than that score. The weapon deals an extra 1d8 Thunder damage to any creature it hits and an extra 3d8 Thunder damage to objects it hits that aren't being worn or carried.",
@@ -8706,8 +8706,8 @@ var Base_MagicItemsList = {
 		attunement: true,
 		description: [
 			"While this magic weapon is within my reach, it grants the following benefits to me and my allies within 30 ft.",
-			"***Alarm***. The weapon magically awakens us from nonmagical sleep when combat begins.",
-			"***Supernatural Readiness***. We have Advantage on Initiative rolls.",
+			"##Alarm##. The weapon magically awakens us from nonmagical sleep when combat begins.",
+			"##Supernatural Readiness##. We have Advantage on Initiative rolls.",
 		],
 		descriptionFull: [
 			"As long as this weapon is within your reach and you are attuned to it, you and allies within 30 feet of you gain the following benefits.",

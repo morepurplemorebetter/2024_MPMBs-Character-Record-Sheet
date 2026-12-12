@@ -398,7 +398,8 @@ function dynamicFeatureCreation() {
 			}
 			featNames.forEach(function (obj) {
 				var lessonsOfTheFirstOnesName = "Lessons of the First Ones: " + obj.name;
-				invocationFeature[lessonsOfTheFirstOnesName.toLowerCase()] = {
+				var lotfoKey = lessonsOfTheFirstOnesName.toLowerCase();
+				invocationFeature[lotfoKey] = {
 					name: lessonsOfTheFirstOnesName,
 					source: obj.source,
 					minlevel: 2,
@@ -408,6 +409,10 @@ function dynamicFeatureCreation() {
 					description: "",
 					featsAdd: [{ key: obj.key, choice: obj.choice }],
 				};
+				if (obj.name.length > 32 || (typePF && obj.name.length > 24)) {
+					// Some feat names are too long, so compensate by making the extraname shorter
+					invocationFeature[lotfoKey].extraname = "Invocation";
+				}
 				invocationFeature.extrachoices.push(lessonsOfTheFirstOnesName);
 			});
 		}
