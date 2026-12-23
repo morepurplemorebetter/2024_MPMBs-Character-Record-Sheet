@@ -181,6 +181,9 @@ function addAbilityScoreChoicesToFeat(oFeat, abilities, iScoresMaximum, bAddName
 		oFeat.choices = [];
 		if (oFeat.choicesNotInMenu === undefined) oFeat.choicesNotInMenu = true;
 	}
+	if (isArray(oFeat.description)) {
+		oFeat.description = oFeat.description.join("\n");
+	}
 	for (var i = 0; i < abilities.length; i++) {
 		var abi = abilities[i];
 		// Make sure what we got is usable

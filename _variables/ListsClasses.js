@@ -270,7 +270,7 @@ var Base_ClassList = {
 		subclassGainedLevel: 3,
 		attacks: [1, 1, 1, 1, 2],
 		features: {
-			"rage": { // includes the effects of Persistent Rage
+			"rage": { // includes the effects of Persistent Rage and Instinctive Pounce
 				name: "Rage",
 				source: [["SRD24", 28], ["PHB24", 51]],
 				minlevel: 1,
@@ -281,6 +281,9 @@ var Base_ClassList = {
 						" \u2022 Bonus damage to my weapon and Unarmed Strike attacks that use Strength.",
 						" \u2022 Advantage on Strength checks and saves, but can't maintain Concentration.",
 					];
+					if (n >= 7) {
+						arr[0] = "As a Bonus Action, I can enter a Rage and move my Speed. I gain the following in Rage.";
+					}
 					if (n < 15) {
 						arr = arr.concat([
 							"Rage lasts until the end of my next turn, I don Heavy armor, or I become Incapacitated.",
@@ -414,6 +417,14 @@ var Base_ClassList = {
 					return n < 14 ? desc("I have Advantage on Initiative rolls because my instincts are so honed.") : " [Adv on Initiative]";
 				}),
 				advantages: [["Initiative", true]],
+			},
+			"instinctive pounce": {
+				name: "Instinctive Pounce",
+				source: [["SRD24", 29], ["PHB24", 53]],
+				minlevel: 7,
+				description: levels.map(function (n) {
+					return n < 14 ? desc("As part of the Bonus Action I take to enter my Rage, I can move up to half my Speed.") : n < 18 ? " [improves Rage: move half Speed at start]" : undefined;
+				}),
 			},
 			"brutal strike": { // includes the level 13 and 17 Improved Brutal Strike features
 				name: "Brutal Strike",

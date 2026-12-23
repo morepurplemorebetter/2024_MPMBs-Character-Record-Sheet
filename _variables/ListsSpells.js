@@ -4758,7 +4758,7 @@ var Base_SpellsList = {
 		components: "V",
 		duration: "Conc, 1 min",
 		save: "Wis",
-		description: "1 crea save (no move 'til its EoT) or Charmed: no move, Dis atk/Dex save, Adv atk vs it; Act repeat save",
+		description: "1 crea no move " + (typePF ? "till" : "'til") + " its EoT \x26 save or Charmed: no move, Dis atk/Dex save, Adv atk vs it; Act repeat save",
 		descriptionFull: [
 			"One creature that you can see within range must make a Wisdom saving throw. On a successful save, the target dances comically until the end of its next turn, during which it must spend all its movement to dance in place.",
 			"On a failed save, the target has the Charmed condition for the duration. While Charmed, the target dances comically, must use all its movement to dance in place, and has Disadvantage on Dexterity saving throws and attack rolls, and other creatures have Advantage on attack rolls against it. On each of its turns, the target can take an action to collect itself and repeat the save, ending the spell on itself on a success.",

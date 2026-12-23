@@ -6318,6 +6318,7 @@ function ApplyWeapon(inputText, fldName, isReCalc, onlyProf, forceRedo) {
 					AddDmgType(keyFld, fields[weaKey]);
 					break;
 				case "Weight":
+					if (fields[weaKey] == What(keyFld)) continue;
 					var massMod = !isMetric ? 1 : UnitsList.metric.mass;
 					Value(keyFld, RoundTo(fields[weaKey] * massMod, 0.001, true));
 					break;

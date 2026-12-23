@@ -214,7 +214,7 @@ var Base_BackgroundList = {
 			["Spear", "", 3],
 			["Shortbow", "", 2],
 			["Quiver, with:", "", 1],
-			["- Arrows", 20, 0.05],
+			["Arrows", 20, 0.05],
 		],
 		equip1stPage: {
 			weapons: ["Spear", "Shortbow"],
